@@ -1,0 +1,11 @@
+# Install PyTorch FIRST (RTX 5060 needs the CUDA 12.8 build):
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu128
+# Then:  pip install -r requirements.txt
+speech-articulatory-coding
+librosa
+soundfile
+numpy
+pandas
+matplotlib
+jupyter
+ipykernel
